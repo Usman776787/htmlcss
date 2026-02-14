@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education - Usman Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f7fc;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        h2{
+            color:#3d8adb;
+            font-size: 40px;
+        }
+        header {
+            background: #3d8adb;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: 0.3s;
+            padding: 8px 14px;
+            border-radius: 5px;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background: white;
+            color: #3d8adb;
+        }
+
+        main {
+            padding: 120px 10%;
+            background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .edu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            justify-content: center;
+            padding-top: 20px;
+        }
+
+        .edu-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .edu-item:hover {
+            transform: scale(1.05);
+        }
+
+        .edu-item h3 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .edu-item p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            width: 100%;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Usman.Portfolio</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html" class="active">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>My Education</h2>
+        <section class="edu-container">
+            <article class="edu-item">
+                <h3>Bachelor's in Computer Science</h3>
+                <p>2020 - 2024 | University Of Gujrat</p>
+            </article>
+            <article class="edu-item">
+                <h3>High School</h3>
+                <p>Completed in 2020 | Pakiza-bab-ul-Ilm School Sambrial</p>
+            </article>
+            <article class="edu-item">
+                <h3>College</h3>
+                <p>Completed in 2022 | Aspire College Sambrial</p>
+            </article>
+            <article class="edu-item">
+                <h3>Certifications & Courses</h3>
+                <p>Web Development Bootcamp - Academy (2023)</p>
+            </article>
+            <article class="edu-item">
+                <h3>Advanced AI Course</h3>
+                <p>2024 | Google AI</p>
+            </article>
+            <article class="edu-item">
+                <h3>Cyber Security Training</h3>
+                <p>2024 | Coursera</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Usman Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>

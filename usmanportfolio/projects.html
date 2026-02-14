@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Usman Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background: #f4f7fc;
+            color: #333;
+            line-height: 1.6;
+        }
+        .navbar {
+            background: #3d8adb;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+        .nav-links li {
+            margin-left: 20px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: 0.3s;
+            padding: 8px 14px;
+            border-radius: 5px;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            background: white;
+            color: #3d8adb;
+        }
+
+    
+        .projects {
+            padding: 120px 10%;
+            text-align: center;
+        }
+        .projects h2 {
+            font-size: 36px;
+            color: #3d8adb;
+            margin-bottom: 20px;
+        }
+
+
+        .project-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .project-item {
+            background: white;
+            padding: 20px;
+            width: 30%;
+            min-width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .project-item:hover {
+            transform: translateY(-5px);
+        }
+        .project-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            transition: transform 0.3s;
+        }
+        .project-item img:hover {
+            transform: scale(1.1);
+        }
+        .project-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .project-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .project-links a {
+            display: inline-block;
+            margin: 5px;
+            padding: 8px 12px;
+            text-decoration: none;
+            font-size: 14px;
+            color: white;
+            background: #3d8adb;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .project-links a:hover {
+            background: #2b6db4;
+        }
+
+        @media (max-width: 768px) {
+            .project-list {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            width: 100%;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Usman.Portfolio</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-list">
+            <div class="project-item" data-category="web">
+                <img src="./img/image2.jpeg" alt="Portfolio Website">
+                <div class="project-title">Portfolio Website</div>
+                <div class="project-description">A responsive portfolio built with HTML, CSS, and JavaScript to showcase my projects and skills.</div>
+                <div class="project-links">
+                    <a href="https://github.com/yourgithub/portfolio" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="python">
+                <img src="./img/image3.jpeg" alt="To-Do App">
+                <div class="project-title">To-Do App</div>
+                <div class="project-description">A simple task manager using Python and Flask with a database for tracking tasks.</div>
+                <div class="project-links">
+                    <a href="https://github.com/yourgithub/todo-app" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="js">
+                <img src="./img/image4.jpeg" alt="Weather App">
+                <div class="project-title">Weather App</div>
+                <div class="project-description">A weather app using JavaScript and OpenWeather API to provide real-time weather updates.</div>
+                <div class="project-links">
+                    <a href="https://github.com/yourgithub/weather-app" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Usman Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script>
+       
+        function filterProjects(category) {
+            let projects = document.querySelectorAll('.project-item');
+            projects.forEach(project => {
+                if (category === 'all' || project.getAttribute('data-category') === category) {
+                    project.style.display = 'block';
+                } else {
+                    project.style.display = 'none';
+                }
+            });
+        }
+
+       
+        document.addEventListener("DOMContentLoaded", function() {
+            const navLinks = document.querySelectorAll(".nav-links a");
+
+            navLinks.forEach(link => {
+                link.addEventListener("click", function() {
+                  
+                    navLinks.forEach(nav => nav.classList.remove("active"));
+               
+                    this.classList.add("active");
+                });
+            });
+        });
+    </script>
+</body>
+</html>

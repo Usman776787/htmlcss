@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Me - Usman Portfolio">
+    <title>About Me - Usman Portfolio</title>
+
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f7fc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+       
+        .navbar {
+            background: #3d8adb;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: 0.3s;
+            padding: 8px 14px;
+            border-radius: 5px;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            background: white;
+            color: #3d8adb;
+        }
+
+        
+        .about {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 120px 10%;
+            background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+            flex-wrap: wrap;
+        }
+
+        .about-content {
+            max-width: 50%;
+        }
+
+        .about-content h2 {
+            font-size: 36px;
+            color: #3d8adb;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .about-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+       
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        @media (max-width: 900px) {
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-content {
+                max-width: 80%;
+            }
+
+            .about-image img {
+                width: 250px;
+                height: 250px;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            let currentLocation = window.location.href;
+            let menuItems = document.querySelectorAll(".nav-links a");
+            
+            menuItems.forEach(item => {
+                if (item.href === currentLocation) {
+                    item.classList.add("active");
+                } else {
+                    item.classList.remove("active");
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Usman.Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about">
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>Hi, I'm Usman, a passionate <strong>Computer Science student</strong> with a deep interest in software development and web technologies.</p>
+                <p>I enjoy solving problems using <strong>C++, Python, and JavaScript</strong>, and I am always eager to learn new technologies and frameworks.</p>
+                <p>My goal is to <strong>develop efficient, scalable, and user-friendly applications</strong> that have a meaningful impact.</p>
+            </div>
+            <div class="about-image">
+                <img src="img/img2.jpg" alt="Profile Image">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Usman Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
